@@ -1,0 +1,30 @@
+body {
+    background-color: #f37c51;   /* REQUIRED: background */
+    font-family: Arial, sans-serif;  /* REQUIRED: font family */
+    color: #f9f9f9;  /* REQUIRED: font color */
+}
+
+.nav {
+    background-color: #333;
+    padding: 10px;
+}
+
+.nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+.header {
+    text-align: center;
+    padding: 20px;
+}
+
+.content {
+    padding: 20px;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 20px;
+}
